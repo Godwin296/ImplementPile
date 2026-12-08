@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Pile",
+      "request": "launch",
+      "mainClass": "Pile",
+      "projectName": "ImplementationPile_f26a809d"
+    },
+    {
+      "type": "java",
+      "name": "JavaFX App",
+      "request": "launch",
+      "mainClass": "App",
+      "vmArgs": "--module-path \"D:/javafx-sdk-25/lib\" --add-modules javafx.controls,javafx.fxml"
+    }
+  ]
+}
