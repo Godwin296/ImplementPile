@@ -266,7 +266,7 @@ public class FenetrePile {
             }
         });
 
-        depiler1.setOnAction(e -> {
+        depiler2.setOnAction(e -> {
             if(!pile.estVide()) {
                 rafraichir();
                 int g = pile.getTaille() - 1;
